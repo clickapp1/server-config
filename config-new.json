@@ -8,23 +8,23 @@
   "servers": [
     {
       "name": "Server 1",
-      "url": "https://mtl-app.com/register?code=66EECEC9A44EB745&t=59284"
+      "url": "https://mtl-app.com/register?code=66EECEC9A44EB745&t=538484"
     },
     {
       "name": "Server 2",
-      "url": "https://mtl-pro.com/register?code=66EECEC9A44EB745&t=48204"
+      "url": "https://mtl-pro.com/register?code=66EECEC9A44EB745&t=48294"
     },
     {
       "name": "Server 3",
-      "url": "https://mtl.onl/register?code=66EECEC9A44EB745&t=49583"
+      "url": "https://mtl.onl/register?code=66EECEC9A44EB745&t=41083"
     },
     {
       "name": "Server 4",
-      "url": "https://mtl.mobi/register?code=66EECEC9A44EB745&t=29582"
+      "url": "https://mtl.mobi/register?code=66EECEC9A44EB745&t=23982"
     },
     {
       "name": "Server 5",
-      "url": "https://lottomatik.co/register?code=66EECEC9A44EB745&t=10482"
+      "url": "https://lottomatik.co/register?code=66EECEC9A44EB745&t=11942"
     }
   ]
 }
